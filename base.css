@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+.menu {
+    width: 200px;
+    background-color: #005555;
+    padding: 20px;
+}
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+.menu ul li {
+    margin: 10px 0;
+}
+.menu ul li a button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007777;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.menu ul li a button:hover {
+    background-color: #009999;
+}
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.header {
+    background-color: #007777;
+    text-align: center;
+    padding: 20px;
+}
+.header img {
+    max-width: 100%;
+    height: auto;
+}
+.content {
+    padding: 20px;
+    flex: 1;
+}
+.content h1 {
+    color: #005555;
+}
+.content p {
+    line-height: 1.6;
+}
+.content table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+.content table thead th {
+    background-color: #005555;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+.content table tbody tr:nth-child(even) {
+    background-color: rgba(187, 187, 187, 0.744);
+}
+.content table tbody tr:hover td {
+    background-color: lightblue;
+    cursor: pointer;
+}
+.content table td, .content table th {
+    border: 1px solid #000;
+    padding: 10px;
+    text-align: center;
+}
+.content table tfoot td {
+    background-color: #005555;
+    color: white;
+    text-align: center;
+}
+.content fieldset {
+    border-radius: 10px;
+    border-color: #007777;
+    margin: 20px 0;
+}
+.content form label {
+    display: inline-block;
+    width: 100px;
+    margin: 10px 0;
+}
+.content form input, .content form textarea, .content form select {
+    margin: 10px 0;
+    padding: 5px;
+    width: 300px;
+}
+.content form input[type="submit"], .content form input[type="reset"], .content form input[type="button"] {
+    width: auto;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.footer {
+    background-color: #005555;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.footer p {
+    margin: 5px 0;
+}
+.map-frame {
+    border: 0;
+    margin: 20px 0;
+}

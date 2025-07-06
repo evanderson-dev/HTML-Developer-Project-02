@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Clínica Saúde Total</title>
+    <link rel="stylesheet" href="base.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <ul>
+                <li><a href="index.html"><button type="button">Página Principal</button></a></li>
+                <li><a href="sobre.html"><button type="button">Sobre a Clínica</button></a></li>
+                <li><a href="horario.html"><button type="button">Horário de Atendimento</button></a></li>
+                <li><a href="contato.html"><button type="button">Contato</button></a></li>
+            </ul>
+        </div>
+        <div class="main">
+            <div class="header">
+                <img src="banner.png" alt="Contato" width="800" title="Contato">
+            </div>
+            <div class="content">
+                <h1>Entre em Contato</h1>
+                <p><strong>Telefones:</strong> (11) 1234-5678 (Fixo) | (11) 98765-4321 (WhatsApp)</p>
+                <p><i>Endereço:</i> Av. Principal, 123, Centro, Cidade - SP, CEP: 12345-678</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.123456789!2d-46.633308!3d-23.550520!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDMzJzAyLjAiUyA0NsKwMzgnMDAuMCJX!5e0!3m2!1spt-BR!2sbr!4v1631234567890" width="600" height="450" class="map-frame" allowfullscreen="" title="Localização da Clínica"></iframe>
+                <fieldset>
+                    <legend>Formulário de Contato</legend>
+                    <form name="contato" method="POST" action="#">
+                        <label>Nome: </label><input type="text" name="nome" title="Digite seu nome" placeholder="Seu nome" required><br>
+                        <label>E-mail: </label><input type="email" name="email" title="Digite seu e-mail" placeholder="Seu e-mail" required><br>
+                        <label>Assunto: </label><input type="text" name="assunto" title="Digite o assunto" placeholder="Assunto" required><br>
+                        <label>Mensagem: </label><textarea name="mensagem" rows="4" cols="50" title="Digite sua mensagem" placeholder="Sua mensagem..." required></textarea><br>
+                        <label>Data: </label><input type="date" name="date" title="Selecione uma data" required><br>
+                        <label>Hora: </label><input type="time" name="time" title="Selecione um horário" required><br>
+                        <label>Mês: </label>
+                        <select name="month" title="Selecione um mês" required>
+                            <option value="" disabled selected>Selecione um mês</option>
+                            <option value="01">Janeiro</option>
+                            <option value="02">Fevereiro</option>
+                            <option value="03">Março</option>
+                            <option value="04">Abril</option>
+                            <option value="05">Maio</option>
+                            <option value="06">Junho</option>
+                            <option value="07">Julho</option>
+                            <option value="08">Agosto</option>
+                            <option value="09">Setembro</option>
+                            <option value="10">Outubro</option>
+                            <option value="11">Novembro</option>
+                            <option value="12">Dezembro</option>
+                        </select><br>
+                        <label>Consulta Preferida: </label>
+                        <select name="servico" title="Selecione um serviço" required>
+                            <option value="" disabled selected>Selecione um serviço</option>
+                            <option value="clinica_geral">Clínica Geral</option>
+                            <option value="psicologia">Psicologia</option>
+                            <option value="pediatria">Pediatria</option>
+                            <option value="oftalmologia">Oftalmologia</option>
+                        </select><br>
+                        <label>Prioridade: </label>
+                        <input type="radio" name="prioridade" value="Baixa" title="Prioridade Baixa" required> Baixa
+                        <input type="radio" name="prioridade" value="Média" title="Prioridade Média"> Média
+                        <input type="radio" name="prioridade" value="Alta" title="Prioridade Alta"> Alta<br>
+                        <label>Receber Notas: </label><input type="checkbox" name="notas" value="Sim" title="Marque para receber notas"> Sim<br>
+                        <input type="hidden" name="origem" value="contato_form">
+                        <input type="submit" value="Enviar">
+                        <input type="reset" value="Limpar">
+                        <input type="button" value="Ajuda" onclick="alert('Preencha todos os campos e clique em Enviar!')">
+                    </form>
+                </fieldset>
+            </div>
+            <div class="footer">
+                <p><strong>Clínica Saúde Total</strong></p>
+                <p><i>Endereço:</i> Av. Principal, 123, Centro, Cidade - SP</p>
+                <p><u>Telefone:</u> (11) 1234-5678 | <u>WhatsApp:</u> (11) 98765-4321</p>
+                <p><small>© 2025 Clínica Saúde Total. Todos os direitos reservados.</small></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
